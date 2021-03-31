@@ -1,8 +1,8 @@
 ### Evolution of Algebraic Terms
 * [Home](https://github.com/nick-falco/eat/wiki)
 * [Installation instructions](https://github.com/nick-falco/eat/wiki#installation)
-* [Example usage](https://github.com/nick-falco/eat/wiki#example-usage)
 * [References](https://github.com/nick-falco/eat/wiki#references)
+* [Examples](https://github.com/nick-falco/eat/wiki/Examples)
 
 ### Program Usage By Version
 
