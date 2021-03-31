@@ -16,7 +16,7 @@ in the root project directory, or run
 python setup.py develop
 ```
 
-<h4>How to use</h4>
+<h4>Example usage</h4>
 
 To run the program, run the `eat` command in the console.
 
@@ -46,7 +46,10 @@ To view a the help text displaying all options, run `eat -h` or `eat --help`.
 
 and custom target array:
 
-[[0], [2], [2], [2], [0], [2], [1], [2], [2], [2], [0], [2], [1], [2], [0], [2], [1], [0], [2], [2], [0], [2], [2], [0], [0], [0], [1]]
+
+[[0], [2], [2], [2], [0], [2], [1], [2], [2], [2], [0], [2], [1], [2], [0],
+[2], [1], [0], [2], [2], [0], [2], [2], [0], [0], [0], [1]]
+
 
 run:
 ```
