@@ -1,5 +1,5 @@
 ### Evolution of Algebraic Terms
-* [About](https://github.com/nick-falco/eat/wiki)
+* [Home](https://github.com/nick-falco/eat/wiki)
 * [Installation Instructions]()
 ### Algorithm Descriptions
 * [v0.0.3-1]()
