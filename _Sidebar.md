@@ -7,11 +7,9 @@
 ### Program Usage By Version
 
 * [v0.0.3-1 Description]()
-* [v0.0.4 Description]()
 * [v0.0.5 Description]()
 
 ### Algorithm Descriptions
 * [v0.0.3-1 Algorithm](https://github.com/nick-falco/eat/blob/main/eat/static/algorithms/Beam_Algorithm_v0_0_3_1.pdf)
-* [v0.0.4 Algorithm]()
 * [v0.0.5 Algorithm](https://github.com/nick-falco/eat/blob/main/eat/static/algorithms/Beam_Algorithm_v0_0_5.pdf)
 
