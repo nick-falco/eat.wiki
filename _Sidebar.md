@@ -4,7 +4,7 @@
 * [References](https://github.com/nick-falco/eat/wiki#references)
 * [Examples](https://github.com/nick-falco/eat/wiki/Examples)
 
-### Program Usage By Version
+### Software Description By Version
 
 * [v0.0.3-1 Description](https://github.com/nick-falco/eat/wiki/v0.0.3-1-Description)
 * [v0.0.5 Description](https://github.com/nick-falco/eat/wiki/v0.0.5-Description)
