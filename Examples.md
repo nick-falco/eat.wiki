@@ -59,7 +59,7 @@ eat -a DDA --groupoid 1 1 2 0 2 0 0 2 1 --target-random --verbose
 <b>3.)</b> Run DDA using the same groupoid as in example 1, but with a ternary descriminator target:
 
 ```
-eat -a DDA --groupoid 1 1 2 0 2 0 0 2 1 --target-ternary-descriminator
+eat -a DDA --groupoid 1 1 2 0 2 0 0 2 1 -tdt
 ```
 
 <b>5.)</b> Run DDA using the same groupoid as in example 1, but with a random target and
@@ -102,7 +102,7 @@ and a ternary descriminator target operation:
 
 run:
 ```
-eat -a DDA --groupoid 1 3 1 2 1 2 2 3 2 0 0 3 2 2 1 2 --target-ternary-descriminator
+eat -a DDA --groupoid 1 3 1 2 1 2 2 3 2 0 0 3 2 2 1 2 -tdt
 ```
 
 <b>9.)</b> Find a term using the BEAM algorithm with
@@ -115,16 +115,9 @@ eat -a DDA --groupoid 1 3 1 2 1 2 2 3 2 0 0 3 2 2 1 2 --target-ternary-descrimin
 | 1 | 1 | 0 | 0 |
 | 2 | 0 | 0 | 1 |
 
-and a ternary descriminator target operation:
+and a ternary discriminator target operation:
 
 run:
 ```
-eat -a BEAM --groupoid 2 1 2 1 0 0 0 0 1 --target-ternary-descriminator
-```
-
-<b>10.)</b> Same as example 9 but with a beam width of 3 and a beam timeout of 0.03 seconds
-
-run:
-```
-eat -a BEAM --groupoid 2 1 2 1 0 0 0 0 1 --target-ternary-descriminator --beam-width 3 --beam-timeout 0.03
+eat -a BEAM --groupoid 2 1 2 1 0 0 0 0 1 -tdt
 ```
