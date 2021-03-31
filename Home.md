@@ -5,7 +5,7 @@ EAT is software implementation of the algorithms described in papers Evolution o
 a second. It has applications in both the fields of Mathematics and Computer Engineering.
 </p>
 
-<h4>Installation</h4>
+<h4 name="installation">Installation</h4>
 
 For a development install first download the project and then run
 ```
