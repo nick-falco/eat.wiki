@@ -10,7 +10,7 @@ a second. It has applications in both the fields of Mathematics and Computer Eng
 To install run
 ```
 pip install evolution-of-algebraic-terms
-``
+```
 
 For a development install first download the project and then run
 ```
