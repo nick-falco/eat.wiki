@@ -105,7 +105,7 @@ run:
 eat -a DDA --groupoid 1 3 1 2 1 2 2 3 2 0 0 3 2 2 1 2 -tdt
 ```
 
-<b>9.)</b> Find a term using the BEAM algorithm with
+<b>9.)</b> Find a term using the Sample Beam Algorithm (SBA) with
 
 3 element primal groupoid:
 
@@ -119,5 +119,49 @@ and a ternary discriminator target operation:
 
 run:
 ```
-eat -a BEAM --groupoid 2 1 2 1 0 0 0 0 1 -tdt
+eat -a SBA --groupoid 2 1 2 1 0 0 0 0 1 -tdt
+```
+
+<b>10.)</b> Find a term using the Female Beam Algorithm with
+
+4 element primal groupoid:
+
+| * | 0 | 1 | 2 | 3 |   
+|---|---|---|---|---|
+| 0 | 1 | 3 | 1 | 2 |
+| 1 | 1 | 2 | 2 | 3 |
+| 2 | 2 | 0 | 0 | 3 |
+| 3 | 2 | 2 | 1 | 2 |
+
+and a ternary descriminator target operation and verbose output:
+
+[[0], [1], [2], [3], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [1], [1], [1], [1], [0], [1], [2], [3], [1], [1], [1],
+ [1], [1], [1], [1], [1], [2], [2], [2], [2], [2], [2], [2], [2], [0], [1], [2], [3], [2], [2], [2], [2], [3], [3], [3], [3], [3], [3],
+ [3], [3], [3], [3], [3], [3], [0], [1], [2], [3]]
+
+run:
+```
+eat -a FBA --groupoid 1 3 1 2 1 2 2 3 2 0 0 3 2 2 1 2 -tdt -v
+```
+
+<b>11.)</b> Find a term using the Male Female Beam Algorithm with
+
+4 element primal groupoid:
+
+| * | 0 | 1 | 2 | 3 |   
+|---|---|---|---|---|
+| 0 | 1 | 3 | 1 | 2 |
+| 1 | 1 | 2 | 2 | 3 |
+| 2 | 2 | 0 | 0 | 3 |
+| 3 | 2 | 2 | 1 | 2 |
+
+and a ternary descriminator target operation and print a summary output:
+
+[[0], [1], [2], [3], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [0], [1], [1], [1], [1], [0], [1], [2], [3], [1], [1], [1],
+ [1], [1], [1], [1], [1], [2], [2], [2], [2], [2], [2], [2], [2], [0], [1], [2], [3], [2], [2], [2], [2], [3], [3], [3], [3], [3], [3],
+ [3], [3], [3], [3], [3], [3], [0], [1], [2], [3]]
+
+run:
+```
+eat -a MFBA --groupoid 1 3 1 2 1 2 2 3 2 0 0 3 2 2 1 2 -tdt -ps
 ```
