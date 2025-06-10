@@ -1,9 +1,32 @@
+# 💻 Command Line Usage
+
+## What is a Command Line Application?
+A command line application is a program you run by typing commands in a text-based interface called a "terminal" or "command prompt." Instead of clicking buttons with your mouse, you type instructions and press Enter. Think of it like having a conversation with your computer using text commands.
+
+## How to Open the Terminal
+### On Windows:
+1. Press Windows key + R
+2. Type cmd and press Enter
+3. A black window will open - this is your command prompt
+### On Mac:
+1. Press Command + Space to open Spotlight
+2. Type terminal and press Enter
+3. A window will open - this is your terminal
+### On Linux:
+1. Press Ctrl + Alt + T or search for "Terminal" in your applications
+
+## How to Run EAT Commands
+Once you have the terminal open:
+1. Type the command exactly as shown in the examples below
+2. Press Enter to run the command
+3. Wait for results - EAT will show you the mathematical output. Type new commands on the next line that appears.
+
 <h4>Example usage</h4>
 
-To run the program, run the `eat` command in the console.
+To run EAT with default settings, simply type `eat` on the command line and press Enter:
 
 ```
->>> eat
+eat
 xz*zx*zy**xy*zyzz***y**xzy*y**zxz*x*zyz**y*zy*y*xzy*y*xzx**y*yxx**xzzxzx***z***zy*zzy*zx*yyx*yyz*zz
 **********************zxzzz**x**y*yyx**zy****yzxz**xzzxz*z**zxzy*xyyx*z*****zxxzyyxxz*zx*z***xz*y*y
 zzz***yz***yz*xy*****************yzy*yzzy*zyy*****yxx**xzzzz*y***x******zzy*x*z*x*yy*y**xy*xy*z*zxx
@@ -13,6 +36,10 @@ yx****yyyxz*xyxxyz**zz*x*yz****xzyyyyzyxy**zy**y*x**xz********yyxx*y*yxxz*xxxyzy
 ```
 
 To view a the help text displaying all options, run `eat -h` or `eat --help`.
+
+```
+eat --help
+```
 
 <h4>Examples</h4>
 
@@ -122,7 +149,7 @@ run:
 eat -a SBA --groupoid 2 1 2 1 0 0 0 0 1 -tdt
 ```
 
-<b>10.)</b> Find a term using the Female Beam Algorithm with
+<b>10.)</b> Find a term using the Female Beam Algorithm (FBA) with
 
 4 element primal groupoid:
 
@@ -144,7 +171,7 @@ run:
 eat -a FBA --groupoid 1 3 1 2 1 2 2 3 2 0 0 3 2 2 1 2 -tdt -v
 ```
 
-<b>11.)</b> Find a term using the Male Female Beam Algorithm with
+<b>11.)</b> Find a term using the Male Female Beam Algorithm (MFBA) with
 
 4 element primal groupoid:
 
