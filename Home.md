@@ -39,6 +39,96 @@ To view a the help text displaying all options, run `eat -h` or `eat --help`.
 
 ```
 eat --help
+usage: eat [-h] [--version] [-a {DDA,MFBA,FBA,SBA}]
+           [-g GROUPOID [GROUPOID ...]] [-rc RUN_COUNT]
+           [-tdt | -trt | -t TARGET [TARGET ...]]
+           [-tfc TARGET_FREE_COUNT]
+           [-tv TERM_VARIABLES [TERM_VARIABLES ...]]
+           [-mtgm {GRA,random-term-generation}] [-p PROBABILITY]
+           [-v] [-ps] [-m M] [-bw BEAM_WIDTH] [-sbw SUB_BEAM_WIDTH]
+           [-iva] [-ac]
+           [-acp AC_PROBABILITIES [AC_PROBABILITIES ...]]
+           [-th TABLE_HEIGHT]
+
+Implementation of Evolution of Algebraic Terms (EAT v2.2.2)
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --version             show program's version number and exit
+  -a {DDA,MFBA,FBA,SBA}, --algorithm {DDA,MFBA,FBA,SBA}
+                        EAT algorithm to run. (default='MFBA').
+                        DDA=Deep Drilling Algorithm, MFBA=Male-
+                        Female Beam Algorithm, FBA=Female Beam
+                        Algorithm, SBA=Sample Beam Algorithm
+  -g GROUPOID [GROUPOID ...], --groupoid GROUPOID [GROUPOID ...]
+                        Gropoid operation matrix
+  -rc RUN_COUNT, --run-count RUN_COUNT
+                        Run the algorithm rc times
+  -tdt, --target-ternary-descriminator
+                        Ternary descriminator target output
+                        (default)
+  -trt, --target-random
+                        Random target output
+  -t TARGET [TARGET ...], --target TARGET [TARGET ...]
+                        Custom target output(space delimited)
+  -tfc TARGET_FREE_COUNT, --target_free_count TARGET_FREE_COUNT
+                        Number of target values to force to accept
+                        any input value (default=0). Useful for
+                        making easier targets.
+  -tv TERM_VARIABLES [TERM_VARIABLES ...], --term-variables TERM_VARIABLES [TERM_VARIABLES ...]
+                        Term variables to use.
+                        (default=['x','y',z'])
+
+Valid term generator options:
+  -mtgm {GRA,random-term-generation}, --male-term-generation-method {GRA,random-term-generation}
+                        Method to use for generating male terms.
+                        Choose from 'GRA' and 'random-term-
+                        generation' (default). The 'GRA' option
+                        randomly creates a male term using the
+                        Gamblers Ruin Algorithm. The 'random-term-
+                        generation' RTG method randomly is a
+                        modified version of the GRA that randomly
+                        selects a 1 to 4 variable occurrence term
+                        tree, and then runs the GRA with the
+                        selected term tree as the starting point if
+                        the randomly selected tree has 4 variable
+                        occurrences. Otherwise, if the term tree
+                        has less than 4 variable occurrences it is
+                        used as is.
+  -p PROBABILITY, --probability PROBABILITY
+                        For random term generation specify the
+                        probability of growing the random term.
+                        Must be a number between 0 and 1. (default
+                        = 0.1 = 10%)
+
+Logging verbosity options:
+  -v, --verbose         Print verbose output
+  -ps, --print-summary  Print a summary of the algorithms result.
+                        (default=False)
+
+Deep Drilling Algorithm only options:
+  -m M                  The value of m to use for the Deep Drilling
+                        Algorithm. This determines the tree height
+                        of the test terms. (default=2)
+
+Beam algorithm only options:
+  -bw BEAM_WIDTH, --beam-width BEAM_WIDTH
+                        Width of the beam (default=3)
+  -sbw SUB_BEAM_WIDTH, --sub-beam-width SUB_BEAM_WIDTH
+                        Width of all sub beams (defaults to the
+                        same as the --beam-width). Only applies the
+                        MFBA algorithm.
+  -iva, --include-validity-array
+                        Whether to include validity array in
+                        verbose log output (default=False)
+
+Options for asymptotic complete:
+  -ac, --asymptotic-complete
+                        Check if groupoid is asymptotic complete.
+  -acp AC_PROBABILITIES [AC_PROBABILITIES ...], --ac-probabilities AC_PROBABILITIES [AC_PROBABILITIES ...]
+                        Probability values to use at height 1.
+  -th TABLE_HEIGHT, --table-height TABLE_HEIGHT
+                        Print a table of this height. (default=700)
 ```
 
 <h4>Examples</h4>
