@@ -235,9 +235,9 @@ eat -a FBA --groupoid 1 3 1 2 1 2 2 3 2 0 0 3 2 2 1 2 -tdt -v
 | 1 | 1 | 0 | 0 |
 | 2 | 0 | 0 | 1 |
 
-and a ternary discriminator target operation:
+and a ternary discriminator target operation and verbose output:
 
 run:
 ```
-eat -a SBA --groupoid 2 1 2 1 0 0 0 0 1 -tdt
+eat -a SBA --groupoid 2 1 2 1 0 0 0 0 1 -tdt -v
 ```
